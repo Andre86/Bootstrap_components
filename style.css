@@ -1,0 +1,21 @@
+body {
+    background-color: black;
+}
+
+h1 {
+
+    letter-spacing: 5px;
+    font-size: 2rem;
+}
+
+header {
+    background-image:linear-gradient(transparent, black), url(./media/header.jpg);
+    background-size: cover;
+    background-position: center;
+
+}
+
+h2 {
+    letter-spacing: 10px;
+}
+
